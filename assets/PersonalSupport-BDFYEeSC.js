@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Cltr0gcK.js";import{t}from"./CohortLanding-C-UtEQkM.js";import{r as n}from"./founder.png.asset-CTr-NtCW.js";var r=e();function i(){return(0,r.jsx)(n,{kind:`cohort`,children:(0,r.jsx)(`div`,{className:`min-h-screen`,children:(0,r.jsx)(t,{personal:!0})})})}export{i as component};
