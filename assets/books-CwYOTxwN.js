@@ -1,0 +1,1 @@
+function e(e){return!/^[1-9]\d*$/.test(e)||!Number.isSafeInteger(Number(e))?null:{number:e,title:`Book ${e}`,filename:`MyBook-${e}.pdf`,url:`https://wellmma.github.io/wellmma_playground/MyBook-${e}.pdf`,whatsappMessage:`Hi! I would like to buy Wellmma Book ${e}. Please share the price and delivery details.`}}export{e as t};
